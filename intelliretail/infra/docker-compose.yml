@@ -1,0 +1,62 @@
+# IntelliRetail — Docker Compose
+# Starts 3 services: the FastAPI API, PostgreSQL with pgvector, and Redis.
+# Run with: docker-compose -f infra/docker-compose.yml up --build
+
+version: "3.9"
+
+services:
+
+  # PostgreSQL database with pgvector extension for vector similarity search.
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: intelliretail_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: intelliretail
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis for session context (MCP context storage).
+  redis:
+    image: redis:7-alpine
+    container_name: intelliretail_redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # The IntelliRetail FastAPI application.
+  api:
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    container_name: intelliretail_api
+    ports:
+      - "8000:8000"
+    env_file:
+      - ../.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@db:5432/intelliretail
+      REDIS_URL: redis://redis:6379
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ..:/app
+    command: uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
+
+volumes:
+  postgres_data:

@@ -1,0 +1,71 @@
+IntelliRetail Return Policy
+============================
+Effective Date: January 1, 2025
+Last Updated: March 15, 2025
+
+1. RETURN ELIGIBILITY
+---------------------
+Customers may return most items purchased on IntelliRetail within 30 days of delivery. To be eligible for a return, the item must be:
+- In original, unused condition
+- In original packaging with all accessories and tags attached
+- Accompanied by the original receipt or order confirmation email
+
+2. NON-RETURNABLE ITEMS
+------------------------
+The following categories cannot be returned:
+- Perishable goods (food, flowers, plants)
+- Personal care items once opened (cosmetics, hygiene products)
+- Digital downloads and software once activated
+- Customized or personalized items
+- Hazardous materials and flammable liquids
+- Gift cards and vouchers
+
+3. HOW TO INITIATE A RETURN
+----------------------------
+Step 1: Log in to your IntelliRetail account
+Step 2: Go to "My Orders" and select the order containing the item you wish to return
+Step 3: Click "Return Item" and select a reason for the return
+Step 4: Print the prepaid return shipping label (available for orders above Rs. 500)
+Step 5: Pack the item securely and drop it at any partner courier location
+Step 6: You will receive a confirmation email once your return is received
+
+4. REFUND TIMELINE
+------------------
+- Credit/Debit Card: 5–7 business days after the return is received and inspected
+- UPI / Net Banking: 3–5 business days
+- IntelliRetail Wallet Credits: Immediate upon return approval
+- Cash on Delivery refunds are issued as wallet credits
+
+5. EXCHANGES
+-------------
+We offer free exchanges for defective products or wrong items sent. To exchange:
+- Select "Exchange" instead of "Return" in your order page
+- Choose the replacement item
+- The replacement will be shipped once we receive the original item
+
+6. DAMAGED OR DEFECTIVE PRODUCTS
+----------------------------------
+If you receive a damaged or defective product, please:
+- File a complaint within 48 hours of delivery
+- Upload a clear photo of the defect using the complaint form
+- Our AI system will assess the priority and a customer support agent will respond within 24 hours
+- Defective items may qualify for an immediate replacement or full refund without returning the item
+
+7. VENDOR RESPONSIBILITY
+-------------------------
+Products fulfilled by third-party vendors follow the same 30-day return policy.
+However, vendor-specific return restrictions will be clearly listed on the product page.
+If a vendor disputes a return, IntelliRetail customer support will mediate within 3 business days.
+
+8. LOYALTY POINTS ON RETURNS
+------------------------------
+If you used loyalty points to purchase an item that is subsequently returned:
+- The loyalty points will be re-credited to your account
+- Cash refund will only cover the amount paid in cash/card after points deduction
+
+9. CONTACT US
+--------------
+For return-related queries, contact our support team:
+- Email: returns@intelliretail.in
+- Chat: Use the in-app AI chat support (available 24/7)
+- Phone: 1800-XXX-XXXX (Mon–Sat, 9 AM–6 PM)

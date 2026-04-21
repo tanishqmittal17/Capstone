@@ -1,0 +1,88 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+wheels/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+venv.bak/
+venv*/
+pyenv-virtualenv/
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Mypy
+.mypy_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.sock
+
+# Environment files
+.env
+.env.*
+secrets.env
+
+# Database
+*.sqlite3
+*.db
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+.docker/*
+
+# Node
+node_modules/
+
+# Keys, certs
+*.pem
+*.key
+*.crt
+*.p12
+
+# Terraform
+.terraform/
+
+# Misc
+*~
+*.swp
+.DS_Store

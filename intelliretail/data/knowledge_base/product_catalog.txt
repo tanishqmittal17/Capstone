@@ -1,0 +1,113 @@
+IntelliRetail Product Catalog — General Information
+======================================================
+Last Updated: April 2025
+
+1. PRODUCT CATEGORIES
+----------------------
+IntelliRetail offers products across the following main categories:
+
+a) Electronics & Gadgets
+   - Smartphones and accessories
+   - Laptops, tablets, and computers
+   - Smart home devices (speakers, plugs, cameras)
+   - Wearables (smartwatches, fitness bands)
+   - Audio (headphones, earbuds, speakers)
+
+b) Home & Kitchen
+   - Kitchen appliances (blenders, mixers, rice cookers, air fryers)
+   - Cookware and bakeware
+   - Storage and organization
+   - Bedding and furnishings
+   - Cleaning supplies and equipment
+
+c) Clothing & Apparel
+   - Men's clothing (shirts, trousers, ethnic wear)
+   - Women's clothing (kurtis, sarees, western wear)
+   - Kids' clothing
+   - Sportswear and activewear
+   - Footwear
+
+d) Health & Beauty
+   - Skincare and face care
+   - Hair care products
+   - Personal hygiene
+   - Health supplements and vitamins
+   - Medical devices (BP monitors, glucometers)
+
+e) Sports & Fitness
+   - Exercise equipment (dumbbells, yoga mats, resistance bands)
+   - Outdoor sports equipment
+   - Fitness trackers and accessories
+   - Sports nutrition
+
+2. PRODUCT QUALITY STANDARDS
+------------------------------
+All products sold on IntelliRetail must meet the following standards:
+- BIS (Bureau of Indian Standards) certification for applicable categories
+- ISI mark for electrical appliances
+- FSSAI certification for food and nutrition products
+- Verified authentic — all vendors are KYC-verified before listing
+
+3. WARRANTY INFORMATION
+------------------------
+Warranty terms vary by product:
+- Electronics: Minimum 1-year manufacturer warranty; extended warranty available for purchase
+- Appliances: 1–2 year manufacturer warranty; 5-year extended warranty plans available
+- Clothing and accessories: No standard warranty; covered by return policy for defects
+- Health devices: 1-year warranty included
+
+To claim warranty:
+1. Check your product's warranty card
+2. Contact the manufacturer directly using the contact details on the warranty card
+3. Alternatively, file a warranty claim through IntelliRetail support
+
+4. PRODUCT AUTHENTICITY
+-------------------------
+IntelliRetail guarantees the authenticity of all products sold on the platform.
+- Each product has a unique SKU and barcode for verification
+- Customers can scan the product QR code in the app to verify authenticity
+- If you suspect a counterfeit product, report it immediately through the complaint system
+
+5. PRODUCT AVAILABILITY
+------------------------
+- Stock availability is shown in real-time on each product page
+- Products marked "In Stock" will be dispatched within 24 hours
+- Products marked "Only X left" have limited availability — order soon
+- "Pre-order" products will be dispatched on the listed date
+- "Out of Stock" products can be added to the wishlist for restock notifications
+
+6. PRODUCT RATINGS AND REVIEWS
+--------------------------------
+- Only verified purchasers can leave ratings and reviews
+- Reviews are moderated by our AI system for spam and inappropriate content
+- Average ratings are calculated from all verified reviews
+- Products with less than 5 reviews show "New" instead of a star rating
+
+7. PRICING POLICY
+------------------
+- All prices are in Indian Rupees (INR) and inclusive of applicable GST
+- Prices are set by vendors and may change at any time
+- IntelliRetail's AI Price Checker tool allows customers to compare prices with major marketplaces
+- Promotional prices during sales events are time-limited
+- Bulk discounts may be available for select products — contact vendors directly
+
+8. PRODUCT IMAGES
+------------------
+- All product images shown are representative of the actual product
+- Color variations due to monitor calibration are normal
+- Product dimensions and weight are listed in the specifications tab
+- If the product looks significantly different from the image, file a complaint
+
+9. BUNDLED PRODUCTS
+--------------------
+Some products are sold as bundles:
+- Bundle pricing is always lower than buying items individually
+- All items in a bundle must be returned together
+- Bundle components cannot be purchased separately unless listed individually
+
+10. CONTACT FOR PRODUCT QUERIES
+---------------------------------
+For specific product questions:
+- Use the in-app AI chat to ask about product features, compatibility, or availability
+- Contact the vendor directly through the "Ask Seller" button on the product page
+- Email: products@intelliretail.in

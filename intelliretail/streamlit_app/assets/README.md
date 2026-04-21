@@ -1,0 +1,1 @@
+Place a small logo image as `logo.png` here to display in the sidebar (optional). Recommended size: 240x80.

@@ -1,0 +1,3 @@
+<step title="Startup Request" date="2026-04-18T08:26:25.436" instance="dacc22" url="/logstream" method="GET" type="request" pid="768,1,7" ScmType="None" >
+  <step title="Cleanup Xml Logs" date="2026-04-18T08:26:25.439" /><!-- duration: 3ms -->
+</step><!-- duration: 13ms -->

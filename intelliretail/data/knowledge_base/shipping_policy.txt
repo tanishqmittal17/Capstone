@@ -1,0 +1,87 @@
+IntelliRetail Shipping Policy
+==============================
+Effective Date: January 1, 2025
+Last Updated: March 15, 2025
+
+1. DELIVERY OPTIONS
+--------------------
+IntelliRetail offers four delivery options:
+
+a) Standard Delivery
+   - Delivery time: 3–5 business days
+   - Delivery fee: FREE for orders above Rs. 500; Rs. 40 for orders below Rs. 500
+   - Available: All PIN codes in India
+
+b) Express Delivery
+   - Delivery time: Next business day
+   - Delivery fee: Rs. 99 flat
+   - Available: Orders placed before 2:00 PM (IST) on business days
+   - Available PIN codes: Metro cities and Tier-1 cities only
+
+c) Scheduled Delivery
+   - Delivery time: Customer chooses a preferred date and time slot
+   - Delivery fee: Rs. 49 flat
+   - Available slots: Morning (9 AM–12 PM), Afternoon (12 PM–4 PM), Evening (4 PM–8 PM)
+   - Scheduling must be done at least 24 hours in advance
+
+d) Store Pickup
+   - Available at select partner store locations
+   - Order ready for pickup within 2 hours of order placement
+   - Free of charge
+   - Identification required at pickup (Aadhaar / PAN / Voter ID)
+
+2. ORDER PROCESSING
+--------------------
+- Orders placed before 12:00 PM on business days are processed the same day
+- Orders placed after 12:00 PM or on weekends/holidays are processed the next business day
+- You will receive a confirmation SMS and email once your order is processed
+
+3. TRACKING YOUR ORDER
+------------------------
+- Once your order is shipped, you will receive a tracking number via SMS and email
+- Track your order in real-time through the IntelliRetail app or website
+- Order status updates: Placed → Processing → Shipped → Out for Delivery → Delivered
+
+4. DELIVERY PARTNERS
+---------------------
+IntelliRetail works with the following logistics partners:
+- BlueDart (Express and Scheduled deliveries)
+- Delhivery (Standard deliveries)
+- DTDC (Standard deliveries in smaller cities)
+- Local store network (Store Pickup)
+
+5. FAILED DELIVERY ATTEMPTS
+-----------------------------
+- Our delivery partner will make up to 3 delivery attempts
+- After 3 failed attempts, the order will be returned to the vendor
+- A full refund will be issued within 5 business days of the return
+- To reschedule a delivery, contact support within 24 hours of a failed attempt
+
+6. CASH ON DELIVERY (COD)
+---------------------------
+- COD is available for orders up to Rs. 5,000
+- COD fee: Rs. 25 additional charge
+- Not available for Express Delivery
+- Exact change is appreciated but not required
+
+7. INTERNATIONAL SHIPPING
+---------------------------
+IntelliRetail currently ships within India only. International shipping is not available.
+
+8. HOLIDAY DELIVERY SCHEDULE
+------------------------------
+During national holidays and festivals (Diwali, Christmas, Holi, etc.), delivery timelines may be extended by 1–2 additional business days. Customers will be notified of any delays via SMS and email.
+
+9. DAMAGED IN TRANSIT
+----------------------
+If your package appears damaged upon arrival:
+- Do not accept the delivery if the outer packaging is severely damaged
+- If damage is discovered after opening, photograph the damage immediately
+- File a complaint within 48 hours using the IntelliRetail app
+- Replacements or refunds for transit damage are processed within 3 business days
+
+10. CONTACT US FOR SHIPPING ISSUES
+------------------------------------
+- Email: shipping@intelliretail.in
+- Chat: In-app AI assistant (24/7)
+- Phone: 1800-XXX-XXXX (Mon–Sat, 9 AM–6 PM)
